@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile</title>
+    <link rel = "stylesheet" href="style.css">
+</head>
+<body>
+    <header class = "site-header">
+        <div class = "container header-inner">
+            <h1 id ="site-title">Tala Taktak</h1>
+            <nav aria-label="Main Nevigation">
+                <u1 class = "nav-list">
+                    <li>
+                        <a href = "#about">About</a>
+                    </li>
+                    <li>
+                        <a href = "#skills">Skills</a>
+                    </li>
+                    <li>
+                        <a href = "#contact">Contact</a>
+                    </li>
+                </u1>
+            </nav>
+        </div>
+    </header>
+<main class = "container main-grid">
+    <aside class ="profile-card">
+        <img id = "profilePhoto" src = "tala.jpg" alt = "Tala">
+        <p class="bio">Hello! I'm a Computer Engineer with passion for efficient design and problem solving</p>
+        <ul class="meta-list">
+            <li>
+                Web Development
+            </li>
+            <li>
+                Software & Application Design
+            </li>
+            <li>
+                Database Management
+            </li>
+        </ul>
+   </aside> 
+<section id="about" class="content">
+    <article>
+        <h2>About</h2>
+        <p>
+            I'm a motivated Computer Engineering student who enjoys learning, building creative projects, and growing my technical and problem solving skills.
+        </p>
+    </article>
+    <div class="interaction">
+        <label for="nameInput">Enter your name</label>
+        <input id="nameInput" type="text">
+        <div class="buttons-row">
+            <button id="greetBtn" class="primary">Say Hello</button>
+            <button id="clearBtn" class="secondary">Clear</button>
+        </div>
+        <div id="output" class="output" aria-live="polite"></div>
+        <div class="status-row">
+            <span id="clickCount" class="muted">Clicked 0 times</span>
+            <span id="lastAction" class="muted">No Action Yet</span>
+        </div>
+    </div>
+</section>
+<section id="skills" class="content">
+    <h3>Skills</h3>
+    <ol>
+        <li>
+            Java & JavaScript
+        </li>
+        <li>
+            Circuit analysis & digital logic design
+        </li>
+        <li>
+            Teamwork & Communication Skills
+        </li>
+    </ol>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <span>
+            © 
+            <span id="year">2025</span>
+            Name
+        </span>
+        <div class="footer-link">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+        </div>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
